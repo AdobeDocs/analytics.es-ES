@@ -25,11 +25,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 187
+source-wordcount: '187'
 ht-degree: 100%
-
 ---
-
 # Detección de búsqueda de pago
 
 [!UICONTROL La detección de búsqueda de pago] diferencia entre búsquedas de pago y naturales en los informes [!UICONTROL Motores de búsqueda] y [!UICONTROL Palabras clave de búsqueda]. Se puede especificar los motores de búsqueda en los que se utilizan publicidades pagadas y definir una cadena de caracteres que se encuentre en la URL de una visita procedente de una publicidad pagada.
