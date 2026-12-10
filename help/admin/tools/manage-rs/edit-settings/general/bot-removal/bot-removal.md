@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Data quality
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0ba418a49e6a226540e0791f0138027566022d6f
+source-git-commit: 49d506c48f136a15587f0576edf7bd4032034722
 workflow-type: tm+mt
-source-wordcount: '778'
-ht-degree: 48%
+source-wordcount: '1083'
+ht-degree: 35%
 ---
 # Eliminación de bots en Adobe Analytics
 
@@ -49,6 +49,22 @@ Los métodos de filtrado de bots estándar y personalizados se admiten en **[!UI
 | Reglas de bots personalizadas | Puede definir y agregar reglas de bots personalizadas basadas en agentes de usuario, direcciones IP o intervalos de IP. |
 
 Para obtener más información, consulte [Comprender y configurar las reglas de bots](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md).
+
+## Uso de la puntuación de bots de Edge Network {#edge-bot-score}
+
+Si envía datos a Adobe Analytics a través de Adobe Experience Platform Edge Network, también puede usar [detección de bots de secuencia de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection). La detección de bots de secuencia de datos agrega una puntuación de bots desde `0` hasta `1` a cada evento, donde `0` significa que el evento no se considera tráfico de bots. Según la configuración del flujo de datos, la puntuación puede incluir valores decimales que reflejen la confianza de Edge Network en que un evento proviene de un bot.
+
+Los datos de Analytics enviados a través de Edge Network pasan por ambos sistemas: la detección de bots de secuencia de datos agrega la puntuación de bots y, a continuación, Analytics aplica las [reglas de bots](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md) del grupo de informes. Las reglas de bots de Analytics no utilizan la puntuación de bots, por lo que la puntuación no elimina ningún dato de los informes por sí sola. Dado que las reglas de bots de Analytics ya eliminan las visitas con las que coinciden, la puntuación de bots es más útil para el tráfico que esas reglas no detectan, como los eventos marcados por detección basada en señales o por reglas de detección de bots de conjuntos de datos. Para utilizar la puntuación de bots en los informes:
+
+1. Cree una [regla de procesamiento](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md) que copie la variable de datos de contexto `a.x.botdetection.score` en un eVar. La puntuación se obtiene como esta variable de datos de contexto porque `botDetection.score` no es uno de los [campos XDM que Analytics asigna automáticamente](/help/implement/aep-edge/xdm-var-mapping.md).
+1. En la configuración [settings](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md) de eVar, establezca **[!UICONTROL Caduca después de]** en **[!UICONTROL Visita]** para que cada puntuación se aplique únicamente al evento del que provino.
+1. [Genere un segmento](/help/components/segmentation/segmentation-workflow/seg-build.md) que excluya los valores de puntuación de bots que considere tráfico de bots. Aplique el segmento a sus proyectos de Analysis Workspace o utilícelo en un [grupo de informes virtuales](/help/components/vrs/vrs-about.md) para eliminar ese tráfico de todos los informes.
+
+>[!TIP]
+>
+>Los valores de eVar son texto, por lo que los segmentos no pueden comparar numéricamente las puntuaciones de bots. En su lugar, use operadores de texto, como **[!UICONTROL igual a]** `1` o **[!UICONTROL comienza con]** `0.9`.
+
+Para informar también sobre el nombre del bot o la regla que coincidió, asigne `a.x.botdetection.name` a un segundo eVar.
 
 ## Uso de una combinación de Herramientas de Adobe
 
