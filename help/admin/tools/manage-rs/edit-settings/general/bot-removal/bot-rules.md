@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
+source-git-commit: 3212b6e570278c2c9143306303cf9e949bc2fd52
 workflow-type: tm+mt
-source-wordcount: 1699
-ht-degree: 37%
-
+source-wordcount: '1731'
+ht-degree: 36%
 ---
-
 # Comprensión y configuración de reglas de bots
 
 Las reglas de bots le permiten eliminar el tráfico del grupo de informes generado por arañas web y bots conocidos. La eliminación del tráfico de bots puede proporcionar una medida más precisa de la actividad del usuario en el sitio web.
@@ -49,7 +47,7 @@ Los datos del tráfico de bots se almacenan en un repositorio independiente para
 
 >[!NOTE]
 >
->Adobe Experience Platform Edge Network proporciona un [servicio de detección de bots](https://experienceleague.adobe.com/docs/experience-platform/datastreams/bot-detection.html?lang=es) que identifica las visitas identificadas como de bots. El proceso de detección de bots que se utiliza en Adobe Analytics es independiente y no hace referencia a la puntuación de bots incluida en los datos que llegan a través de Edge Network. Sin embargo, los dos sistemas utilizan la misma lista de bots de la IAB.
+>Adobe Experience Platform Edge Network proporciona un [servicio de detección de bots](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) independiente que agrega una puntuación de bots a los datos enviados a través de Edge Network. Los datos de Analytics enviados a través de Edge Network pasan por ambos sistemas, pero las reglas de bots de Analytics no utilizan la puntuación de bots. Ambos sistemas pueden utilizar la lista de bots de la IAB, pero sus resultados pueden diferir porque la detección de bots de flujos de datos también admite sus propias reglas y la detección basada en señales. Para usar la puntuación de bots en los informes de Analytics, consulte [Usar la puntuación de bots de Edge Network](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-removal.md#edge-bot-score).
 
 ## Actualizar o cargar reglas de bots
 
@@ -60,7 +58,7 @@ Los datos del tráfico de bots se almacenan en un repositorio independiente para
 
 >[!BEGINSHADEBOX]
 
-Vea ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Configurar reglas de bots](https://experienceleague.adobe.com/es/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"} para ver un vídeo de demostración.
+Vea ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Configurar reglas de bots](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"} para ver un vídeo de demostración.
 
 >[!ENDSHADEBOX]
 
@@ -69,21 +67,21 @@ Para actualizar o cargar reglas de bots:
 
 1. Vaya a **[!UICONTROL Analytics]** > **[!UICONTROL Administrador]** > **[!UICONTROL Grupos de informes]**.
 
-1. Seleccione el grupo de informes donde desee actualizar las reglas de bots y, a continuación, seleccione **[!UICONTROL Editar configuración]** > **[!UICONTROL General]** > **[!UICONTROL Reglas de bots]**.
+1. Select usa el grupo de informes donde quieras actualizar las reglas de bots y luego selecciona **[!UICONTROL Editar configuración]** > **[!UICONTROL General]** > **[!UICONTROL Reglas de bots]**.
 
 1. Utilice cualquiera de las siguientes opciones para actualizar o cargar reglas de bots para el grupo de informes:
 
-   * Seleccione [!UICONTROL **Activar las reglas de filtrado de bots de la IAB**] para eliminar bots de la lista internacional de arañas web y bots de la IAB (International Advertising Bureau&#39;s) a fin de eliminar el tráfico de bots.
+   * Select [!UICONTROL **Habilite las reglas de filtrado de bots de la IAB**] para eliminar bots de la lista internacional de arañas web y bots de la IAB (International Advertising Bureau&#39;s) a fin de eliminar el tráfico de bots.
 
      Le recomendamos que seleccione esta opción como mínimo.
 
      Para obtener más información, consulte la sección siguiente, [Reglas de bots estándar IAB](#standard-iab-bot-rules).
 
-   * Seleccione [!UICONTROL **Agregar regla**] para definir y agregar reglas de bots personalizadas basadas en agentes de usuario, direcciones IP o intervalos de IP.
+   * Select [!UICONTROL **Agregar regla**] para definir y agregar reglas de bots personalizadas basadas en agentes de usuario, direcciones IP o intervalos de IP.
 
      Para obtener más información, consulte la sección siguiente, [Reglas de bots personalizadas](#custom-bot-rules).
 
-   * Junto al área [!UICONTROL **Seleccionar archivo de bots CSV para importar**], seleccione [!UICONTROL **Elegir archivo**] y, a continuación, seleccione el archivo CSV que define las reglas de bots.
+   * Junto al archivo de bots CSV [!UICONTROL **Select para importar el área**], seleccione [!UICONTROL **Elegir archivo**] y, a continuación, seleccione el archivo CSV que define las reglas de bots.
 
      Para obtener más información, consulte la sección siguiente, [Cargar reglas de bots](#upload-bot-rules).
 
@@ -173,11 +171,11 @@ Para importar de forma masiva reglas de bots, puede cargar un archivo CSV que de
 
    * **Coincidencia de intervalo de IP**: defina un intervalo de direcciones IP con las columnas IP Start e IP End. Se pueden usar comodines para buscar coincidencias de rangos IP, por ejemplo de `10.10.10.*` a `10.10.20.*`. Match Rule, Agent Include y Agent Exclude deben estar vacías.
 
-1. En la página Reglas de bots del Administrador del grupo de informes, junto al área [!UICONTROL **Seleccionar archivo CSV para importar**], seleccione [!UICONTROL **Elegir archivo**] y, a continuación, seleccione el archivo CSV que define las reglas de bots que desea importar.
+1. En la página Reglas de bots del Administrador del grupo de informes, junto al área [!UICONTROL **Archivo CSV de bots que importar**], seleccione [!UICONTROL **Elegir archivo**] y, a continuación, seleccione el archivo CSV que define las reglas de bots que desea importar.
 
-1. (Opcional) Seleccione la casilla de verificación **[!UICONTROL Sobrescribir reglas existentes]** para eliminar todas las reglas existentes y reemplazarlas con las reglas definidas en el archivo de carga.
+1. (Opcional) Use Select en la casilla de verificación **[!UICONTROL Sobrescribir reglas existentes]** para eliminar todas las reglas existentes y reemplazarlas con las reglas definidas en el archivo de carga.
 
-1. Seleccione [!UICONTROL **Importar archivo**].
+1. Select [!UICONTROL **Importar archivo**].
 
 1. En el área [!UICONTROL **Conjuntos de reglas**], revise las reglas que se importaron.
 
@@ -189,9 +187,9 @@ Para exportar todas las reglas definidas en la interfaz de usuario en formato CS
 
 1. Vaya a **[!UICONTROL Analytics]** > **[!UICONTROL Administrador]** > **[!UICONTROL Grupos de informes]**.
 
-1. Seleccione el grupo de informes que contiene las reglas de bots que desea exportar y, a continuación, seleccione **[!UICONTROL Editar configuración]** > **[!UICONTROL General]** > **[!UICONTROL Reglas de bots]**.
+1. Select usa el grupo de informes que contiene las reglas de bots que desea exportar y, a continuación, selecciona **[!UICONTROL Editar configuración]** > **[!UICONTROL General]** > **[!UICONTROL Reglas de bots]**.
 
-1. Seleccione **[!UICONTROL Exportar reglas de bots]** y, a continuación, guarde el archivo CSV en el sistema de archivos.
+1. Select **[!UICONTROL Exportar reglas de bots]** y, a continuación, guarde el archivo CSV en el sistema de archivos.
 
 ## Efecto de las reglas de bots en la recopilación de datos {#section_F01A3130E7A04A9993371CF26F6586F2}
 
@@ -203,7 +201,7 @@ Las reglas de VISTA se aplican después de las reglas de bots. Consulte [Reglas 
 
 >[!NOTE]
 >
->Las visitas marcadas como *`bots`* se facturan como [llamadas al servidor.](/help/admin/tools/server-call-usage/overage-overview.md)
+>Los hits marcados como *`bots`* se facturan como [llamadas al servidor.](/help/admin/tools/server-call-usage/overage-overview.md)
 
 ## Influencia de la confusión de IP en el filtrado para bots {#section_92E60B95BE8940D983F28C79E0CD6B12}
 
