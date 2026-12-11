@@ -43,11 +43,9 @@ topic_v2:
     internal-label: Optimization
 source-git-commit: 7d733a6375f6c6009563bc53f5a3ff090dbc48ed
 workflow-type: tm+mt
-source-wordcount: 1132
+source-wordcount: '1132'
 ht-degree: 68%
-
 ---
-
 # Advertising Analytics
 
 Advertising Analytics le permite ver todos los datos de búsqueda de pago de Google Ads y Microsoft Advertising alineados en Adobe Analytics. Anteriormente, cualquier dato de Google Ads o Microsoft Advertising tenía que visualizarse en Adobe Advertising o en cada interfaz de publicidad correspondiente. Ahora puede obtener datos de impresiones, clics y costes directamente de los motores de búsqueda, así como instancias de ID de AMO (instancias de clic).
@@ -121,7 +119,7 @@ Advertising Analytics agrega las siguientes dimensiones y métricas a Analysis W
 >
 >Estas métricas son datos que se obtienen a diario, de manera que no tendrán datos correspondientes al día en curso. Tampoco se deben hacer informes de ellas con una granularidad inferior a diario.
 >
->Existe una métrica denominada Instancias de ID de AMO que se define cuando el ID de AMO se establece en una página de destino (es decir, un clic). Esta métrica se captura en tiempo real junto con el acceso a la página de destino y está disponible para el desglose con otras dimensiones establecidas también en la página de destino.
+>Existe una métrica denominada Instancias de ID de AMO que se define cuando el ID de AMO se establece en una página de destino (es decir, un clic). Esta métrica se captura en tiempo real junto con el hit de la página de destino y está disponible para el desglose con otras dimensiones establecidas también en la página de destino.
 
 | Nombre de la métrica | Definición |
 | --- | --- |

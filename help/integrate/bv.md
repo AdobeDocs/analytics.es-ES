@@ -34,7 +34,7 @@ La IA se ha convertido en un canal de descubrimiento principal. Los agentes del 
 >
 >Como parte de esta integración, algunos procesos temporales de datos de Visibilidad de la marca tienen lugar en Estados Unidos. En última instancia, los datos se almacenan en la región designada, según la configuración del contrato de Adobe Analytics.
 
-Si utiliza Customer Recorrido Analytics, una integración entrante independiente y más rica obtiene los mismos datos de tráfico de CDN subyacentes en Customer Journey Analytics a través de Adobe Experience Platform. Esa integración ya está disponible. Ver [integración de Visibilidad de la marca con Customer Journey Analytics](https://experienceleague.adobe.com/es/docs/analytics-platform/using/integrations/bv). Si tiene Customer Journey Analytics, revise primero esa integración, ya que expone más campos y admite la unión de datos de Visibilidad de la marca con otros conjuntos de datos. La integración de Analytics que se describe en esta guía está diseñada para clientes que utilizan Adobe Analytics sin tener acceso a Customer Journey Analytics ni obtener una licencia para él.
+Si utiliza Customer Recorrido Analytics, una integración entrante independiente y más rica obtiene los mismos datos de tráfico de CDN subyacentes en Customer Journey Analytics a través de Adobe Experience Platform. Esa integración ya está disponible. Ver [integración de Visibilidad de la marca con Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/integrations/bv). Si tiene Customer Journey Analytics, revise primero esa integración, ya que expone más campos y admite la unión de datos de Visibilidad de la marca con otros conjuntos de datos. La integración de Analytics que se describe en esta guía está diseñada para clientes que utilizan Adobe Analytics sin tener acceso a Customer Journey Analytics ni obtener una licencia para él.
 
 
 ## Casos de uso
@@ -79,7 +79,7 @@ El conector de Adobe Analytics entrante se configura por grupo de informes a tra
 >
 >El reenvío de registros de BYOCDN proporciona los datos de solicitud de CDN del lado del servidor que se utilizan para el análisis del tráfico real. Los datos no dependen de las etiquetas de JavaScript que se ejecuten en un explorador. Sin la fuente de registro de CDN necesaria, el conector no tendrá datos de tráfico que introducir en el grupo de informes.
 >
->Consulte [Referencia de reenvío de registros BYOCDN](https://experienceleague.adobe.com/es/docs/brand-visibility/using/log-forwarding/log-forwarding-overview) para obtener más información.
+>Consulte [Referencia de reenvío de registros BYOCDN](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview) para obtener más información.
 
 
 >[!IMPORTANT]
@@ -156,16 +156,16 @@ Para abrir la configuración de Adobe Brand Visibility del grupo de informes:
 
 1. Inicie sesión en Adobe Analytics.
 1. Vaya a **[!UICONTROL Administración]** > **[!UICONTROL Grupos de informes]**.
-1. Seleccione el grupo de informes que desea conectar.
-1. Seleccione **[!UICONTROL Editar configuración]**.
+1. Select es el grupo de informes que desea conectar.
+1. Select **[!UICONTROL Editar configuración]**.
 1. En el menú contextual, seleccione **[!UICONTROL Adobe Brand Visibility]**.
 
 Para aprovisionar el conector:
 
-1. Seleccione **Aprovisionar el conector de datos de Adobe Brand Visibility**.
+1. Select **Aprovisionar el conector de datos de Adobe Brand Visibility**.
 1. Revise las dimensiones y métricas que se agregarán a este grupo de informes (enumeradas en [Cómo funciona](#how-it-works)).
-1. En **Seleccionar sitio de Adobe Brand Visibility**, elija el sitio al que conectarse a este grupo de informes. Una vez conectado, los datos de resumen del sitio se sincronizan con este grupo de informes cada hora.
-1. Seleccione **Habilitar**.
+1. En **Sitio de Select Adobe Brand Visibility**, elija el sitio al que conectarse a este grupo de informes. Una vez conectado, los datos de resumen del sitio se sincronizan con este grupo de informes cada hora.
+1. Select **Habilitar**.
 
    Una vez activadas, estas variables no se pueden eliminar de este grupo de informes. Al habilitar el conector, se inicia un relleno de 90 días y se importan los últimos 90 días de datos de Adobe Brand Visibility en este grupo de informes.
 
@@ -182,9 +182,9 @@ Una vez habilitado el conector, espere a que se complete el relleno inicial y la
 Para desactivar el conector:
 
 1. Vaya a **Administración → Grupos de informes → Editar configuración → Adobe Brand Visibility**.
-1. Seleccione **Anular el aprovisionamiento de Adobe Brand Visibility Data Connector**.
+1. Select **Desaprovisionar el conector de datos de Adobe Brand Visibility**.
 1. Confirme que el sitio de Adobe Brand Visibility que aparece en la lista es el que desea desconectar.
-1. Seleccione **Deshabilitar**.
+1. Select **Deshabilitar**.
 1. Reconozca la advertencia para confirmar.
 
 Si solo desea pausar los informes temporalmente, no deshabilite el conector. Póngase en contacto con el equipo de su cuenta de Adobe para discutir las opciones para pausar la creación de informes antes de deshabilitarla.
@@ -237,8 +237,8 @@ Consulte los siguientes problemas y cómo solucionarlos.
 
 >[!MORELIKETHIS]
 >
->[Referencia de integración de Visibilidad de la marca /LMO](https://experienceleague.adobe.com/es/docs/analytics-platform/using/integrations/bv)
->[Referencia de reenvío de registro BYOCDN](https://experienceleague.adobe.com/es/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)
+>[Referencia de integración de Visibilidad de la marca /LMO](https://experienceleague.adobe.com/en/docs/analytics-platform/using/integrations/bv)
+>[Referencia de reenvío de registro BYOCDN](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)
 
 ## Notas de redacción para documentos (no para publicación)
 
@@ -256,4 +256,4 @@ Esta sección es para revisión interna y debe eliminarse antes de publicar.
 
 ## Integración saliente
 
-Esta guía cubre únicamente la Visibilidad de la marca de entrada, que añade datos sobre el tráfico de bots y agentes automatizados a un grupo de informes de Analytics. En la documentación de integración publicada también se describe una dirección de salida en la que los datos de rendimiento de Analytics se ponen a disposición de la Visibilidad de la marca dentro del producto de Visibilidad de la marca. Esa dirección está fuera del ámbito de esta guía. Consulte la [documentación de Visibilidad de la marca](https://experienceleague.adobe.com/es/docs/brand-visibility/using/resources/adobe-analytics-integration) para obtener más información sobre la integración saliente.
+Esta guía cubre únicamente la Visibilidad de la marca de entrada, que añade datos sobre el tráfico de bots y agentes automatizados a un grupo de informes de Analytics. En la documentación de integración publicada también se describe una dirección de salida en la que los datos de rendimiento de Analytics se ponen a disposición de la Visibilidad de la marca dentro del producto de Visibilidad de la marca. Esa dirección está fuera del ámbito de esta guía. Consulte la [documentación de Visibilidad de la marca](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/adobe-analytics-integration) para obtener más información sobre la integración saliente.

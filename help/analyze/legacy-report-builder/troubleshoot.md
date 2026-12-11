@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
 source-git-commit: 33bb8dc51fa1e0365fbf2b4ef10fd0f044f5e368
 workflow-type: tm+mt
-source-wordcount: 1471
+source-wordcount: '1471'
 ht-degree: 63%
-
 ---
-
 # Solución de problemas y prácticas recomendadas para Report Builder
 
 {{legacy-arb}}
@@ -115,6 +113,6 @@ Esta sección incluye una lista de ejemplo de los mensajes de error que pueden p
 
 Para registrar solicitudes con fines de resolución de problemas, en el complemento heredado de Report Builder:
 
-1. Seleccionar **[!UICONTROL opciones]**
-1. Seleccione **[!UICONTROL Registrar solicitud de Report Builder en archivo local (para solución de problemas)]**.<br/>Las solicitudes se almacenan en un archivo local con fecha y sello en un directorio **[!UICONTROL ReportBuilderLogs]** dentro de la carpeta **[!UICONTROL Documentos]**.
+1. Select **[!UICONTROL Opciones]**
+1. Select **[!UICONTROL Registra la solicitud del Report Builder en el archivo local (para solucionar problemas)]**.<br/>Las solicitudes se almacenan en un archivo local con fecha y sello en un directorio **[!UICONTROL ReportBuilderLogs]** dentro de tu carpeta **[!UICONTROL Documentos]**.
 

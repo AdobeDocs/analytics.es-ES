@@ -125,7 +125,7 @@ ht-degree: 99%
   + Paneles {#panels}
     + [Información general](analysis-workspace/c-panels/panels.md)
     + [Panel en blanco](analysis-workspace/c-panels/blank-panel.md)
-    + [Analytics para Target](analysis-workspace/c-panels/a4t-panel.md)
+    + [Analytics for Target](analysis-workspace/c-panels/a4t-panel.md)
     + [Atribución](analysis-workspace/c-panels/attribution.md)
     + [De forma libre](analysis-workspace/c-panels/freeform-panel.md)
     + [Público medio por minuto de medios](analysis-workspace/c-panels/average-minute-audience-panel.md)

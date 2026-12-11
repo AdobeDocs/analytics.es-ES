@@ -44,11 +44,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 471
+source-wordcount: '471'
 ht-degree: 100%
-
 ---
-
 # Información general sobre Adobe Analytics
 
 Adobe Analytics permite a las organizaciones recopilar datos y obtener información procesable de cualquier interacción digital del cliente. Con análisis en profundidad, informes versátiles e inteligencia predictiva, las organizaciones adquieren la base de información que necesitan para crear mejores experiencias para sus clientes.
