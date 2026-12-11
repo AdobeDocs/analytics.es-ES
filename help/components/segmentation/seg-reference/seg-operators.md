@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 38%
+source-wordcount: '1387'
+ht-degree: 33%
 ---
 # Operadores de comparación para segmentos
 
@@ -50,6 +50,18 @@ Por ejemplo, tiene un nombre de página denominado *Mi excelente producto*.
 * La regla de segmento **[!UICONTROL Nombre de página]** **[!UICONTROL coincide con]** `* product` coincidirá con el nombre de página anterior.
 * Sin embargo, la regla **[!UICONTROL Nombre de página]** **[!UICONTROL coincide]** `My \* product` coincide únicamente con el nombre de página *Mi* Producto*.
 
+## Espacios en valores de segmento {#spaces}
+
+{{release-limited-testing-section}}
+
+Los segmentos tratan los espacios como parte del valor que introduzca. Esto incluye espacios al principio, al medio o al final de un valor.
+
+* **Espacios al principio o al final de un valor**: Un espacio al principio o al final de un valor cambia lo que coincide con el valor. Por ejemplo, supongamos que su dimensión de ID de aplicación incluye los valores `MyApp 1.4.2` y `MyApp 2.21.0`, y que desea excluir todas las versiones de la versión 1:
+  * **[!UICONTROL El id. de aplicación]** **[!UICONTROL no contiene]** ` 1.` (un espacio seguido de `1.`) excluye `MyApp 1.4.2`, pero mantiene `MyApp 2.21.0`.
+  * **[!UICONTROL El id. de aplicación]** **[!UICONTROL no contiene]** `1.` (sin espacio) excluye ambos valores, porque `2.21.0` también contiene `1.`.
+* **Espacios entre palabras**: el operador **[!UICONTROL contains]** evalúa todo el valor, incluidos los espacios entre palabras. Por ejemplo, **[!UICONTROL el nombre de página]** **[!UICONTROL contiene]** `post office` coincide con *las horas de oficina de correos*, pero no con *publicar un comentario* o *las ubicaciones de las oficinas*. Para hacer coincidir elementos que contengan cualquiera de varias palabras, use **[!UICONTROL contiene cualquiera de]**.
+* **Valores que contienen solo espacios**: Un valor compuesto solo por espacios se evalúa como cualquier otro valor. Por ejemplo, **[!UICONTROL Nombre de página]** **[!UICONTROL contiene]** un solo espacio coincide con cualquier nombre de página que contenga un espacio.
+
 ## Operadores estándar
 
 | Operador | La dimensión, segmento o evento de métrica seleccionado... |
@@ -57,7 +69,7 @@ Por ejemplo, tiene un nombre de página denominado *Mi excelente producto*.
 | **[!UICONTROL es igual que]** | Devuelve elementos que coinciden exactamente con un valor numérico o de cadena. Nota: Si usa caracteres comodín, use el operador **[!UICONTROL matches]**. |
 | **[!UICONTROL no es igual a]** | Devuelve todos los elementos que no contienen la coincidencia exacta del valor introducido.  Nota: Si usa caracteres comodín, use el operador **[!UICONTROL no coincide con]**. |
 | **[!UICONTROL es igual a cualquiera de]** | Devuelve elementos que coinciden exactamente con cualquier valor del campo de entrada (hasta 500 elementos). Por ejemplo, si se introduce `Search Results, Homepage` para la dimensión **[!UICONTROL Nombre de página]** con este operador, coincidirá con *Resultados de búsqueda* y *Página principal*, y se contará como 2 elementos. El campo de entrada para este operador está delimitado por comas. |
-| **[!UICONTROL no es igual a ninguno de]** | Identifica los elementos que coinciden exactamente con cualquier valor del campo de entrada (hasta 500 elementos) y, a continuación, solo devuelve elementos sin estos valores. Por ejemplo, si se introduce `Search Results, Homepage` con este operador para la dimensión **[!UICONTROL Nombre de página]**, se identificarán *Resultados de búsqueda* y *Página principal* y, a continuación, se excluirán **8&rbrace; de los elementos devueltos.** Este ejemplo contaría como 2 elementos. El campo de entrada para este operador está delimitado por comas. |
+| **[!UICONTROL no es igual a ninguno de]** | Identifica los elementos que coinciden exactamente con cualquier valor del campo de entrada (hasta 500 elementos) y, a continuación, solo devuelve elementos sin estos valores. Por ejemplo, si se introduce `Search Results, Homepage` con este operador para la dimensión **[!UICONTROL Nombre de página]**, se identificarán *Resultados de búsqueda* y *Página principal* y, a continuación, se excluirán **8} de los elementos devueltos.** Este ejemplo contaría como 2 elementos. El campo de entrada para este operador está delimitado por comas. |
 | **[!UICONTROL contiene]** | Devuelve elementos que se comparan con las subcadenas de los valores introducidos. Por ejemplo, si la regla es **[!UICONTROL Nombre de página]** **[!UICONTROL contiene]** `Search`, entonces esta regla coincidirá con cualquier página que contenga la subcadena `Search`, incluidos *Resultados de búsqueda*, *Búsqueda* y *Búsquedas*. La cláusula “contiene” no distingue entre mayúsculas y minúsculas en Adobe Analytics, pero en Customer Journey Analytics sí. |
 | **[!UICONTROL no contiene]** | Devuelve lo contrario a la regla **[!UICONTROL contains]**. En concreto, todos los elementos que coincidan con el valor introducido se excluirán de los valores introducidos. Por ejemplo, si la regla es **[!UICONTROL Nombre de página]** **[!UICONTROL no contiene]** `Search`, no coincidirá con ninguna página que contenga la subcadena `Search`, incluidos *Resultados de búsqueda*, *Búsqueda* y *Búsquedas*. Estos valores se excluirán de los resultados. |
 | **[!UICONTROL contiene todo(a)]** | Devuelve elementos comparados con las subcadenas, incluidos valores múltiples unidos. Por ejemplo, si se escribe `Search Results` con este operador para la dimensión **[!UICONTROL Nombre de página]**, coincidirá con *Resultados de búsqueda* y *Resultados de la búsqueda*, pero no con *Búsqueda* ni con *Resultados* por separado. La regla coincidiría con *Search* y *Results* encontrados juntos. El campo de entrada para este operador está delimitado por espacios (100 palabras). |
@@ -98,6 +110,6 @@ Puede segmentar un recuento distinto de elementos dentro de una dimensión. Ejem
 
 >[!BEGINSHADEBOX]
 
-Vea ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Recuentos distintos de dimensiones](https://experienceleague.adobe.com/es/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"} para ver un vídeo de demostración.
+Vea ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Recuentos distintos de dimensiones](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"} para ver un vídeo de demostración.
 
 >[!ENDSHADEBOX]
