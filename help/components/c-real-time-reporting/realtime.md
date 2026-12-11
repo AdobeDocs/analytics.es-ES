@@ -55,7 +55,7 @@ Los informes en tiempo real muestran tráfico de páginas web y clasifican las v
 
 1. En la parte izquierda de la página, en **[!UICONTROL Plantillas]**, seleccione [!UICONTROL **Plantillas de Adobe**].
 
-1. Seleccione [!UICONTROL **Participación**] > **[!UICONTROL Tiempo real]**.
+1. Select [!UICONTROL **Participación**] > **[!UICONTROL Tiempo real]**.
 
 ## Comprender los informes en tiempo real
 
@@ -87,7 +87,7 @@ La configuración y visualización de informes en tiempo real está restringida 
 
 ## Latencia de datos como resultado de la configuración de A4T {#latency-a4t}
 
-Tras habilitar la integración de A4T en Adobe [!DNL Target], experimentará otros 5-10 minutos de latencia en Adobe Analytics. Este aumento de la latencia permite almacenar los datos de Analytics y [!DNL Target] en el mismo hit, lo que le permite desplegar las pruebas por página y por sección de sitio.
+Tras habilitar la integración de A4T en Adobe [!DNL Target], experimentará otros 5-10 minutos de latencia en Adobe Analytics. Este aumento de la latencia permite almacenar los datos de Analytics y [!DNL Target] en el mismo hit, lo que le permite desglosar las pruebas por página y por sección de sitio.
 
 Este aumento se ve reflejado en todos los servicios y herramientas de Adobe Analytics, incluido el flujo en directo y los informes en tiempo real, y se aplica a estos escenarios:
 

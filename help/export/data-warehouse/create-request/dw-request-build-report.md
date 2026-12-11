@@ -17,11 +17,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
 workflow-type: tm+mt
-source-wordcount: 251
+source-wordcount: '251'
 ht-degree: 39%
-
 ---
-
 # Creación de un informe para una solicitud de Data Warehouse
 
 Hay varias opciones de configuración disponibles al crear una solicitud de Data Warehouse. En la siguiente información se describe cómo generar un informe para la solicitud.

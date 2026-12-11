@@ -156,16 +156,16 @@ Para abrir la configuración de Adobe Brand Visibility del grupo de informes:
 
 1. Inicie sesión en Adobe Analytics.
 1. Vaya a **[!UICONTROL Administración]** > **[!UICONTROL Grupos de informes]**.
-1. Seleccione el grupo de informes que desea conectar.
-1. Seleccione **[!UICONTROL Editar configuración]**.
+1. Select es el grupo de informes que desea conectar.
+1. Select **[!UICONTROL Editar configuración]**.
 1. En el menú contextual, seleccione **[!UICONTROL Adobe Brand Visibility]**.
 
 Para aprovisionar el conector:
 
-1. Seleccione **Aprovisionar el conector de datos de Adobe Brand Visibility**.
+1. Select **Aprovisionar el conector de datos de Adobe Brand Visibility**.
 1. Revise las dimensiones y métricas que se agregarán a este grupo de informes (enumeradas en [Cómo funciona](#how-it-works)).
-1. En **Seleccionar sitio de Adobe Brand Visibility**, elija el sitio al que conectarse a este grupo de informes. Una vez conectado, los datos de resumen del sitio se sincronizan con este grupo de informes cada hora.
-1. Seleccione **Habilitar**.
+1. En **Sitio de Select Adobe Brand Visibility**, elija el sitio al que conectarse a este grupo de informes. Una vez conectado, los datos de resumen del sitio se sincronizan con este grupo de informes cada hora.
+1. Select **Habilitar**.
 
    Una vez activadas, estas variables no se pueden eliminar de este grupo de informes. Al habilitar el conector, se inicia un relleno de 90 días y se importan los últimos 90 días de datos de Adobe Brand Visibility en este grupo de informes.
 
@@ -182,9 +182,9 @@ Una vez habilitado el conector, espere a que se complete el relleno inicial y la
 Para desactivar el conector:
 
 1. Vaya a **Administración → Grupos de informes → Editar configuración → Adobe Brand Visibility**.
-1. Seleccione **Anular el aprovisionamiento de Adobe Brand Visibility Data Connector**.
+1. Select **Desaprovisionar el conector de datos de Adobe Brand Visibility**.
 1. Confirme que el sitio de Adobe Brand Visibility que aparece en la lista es el que desea desconectar.
-1. Seleccione **Deshabilitar**.
+1. Select **Deshabilitar**.
 1. Reconozca la advertencia para confirmar.
 
 Si solo desea pausar los informes temporalmente, no deshabilite el conector. Póngase en contacto con el equipo de su cuenta de Adobe para discutir las opciones para pausar la creación de informes antes de deshabilitarla.

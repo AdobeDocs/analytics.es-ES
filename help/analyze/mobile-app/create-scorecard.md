@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Reporting
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 2614
+source-wordcount: '2614'
 ht-degree: 97%
-
 ---
-
 # Creación de un cuadro de resultados móvil {#create-a-mobile-scorecard}
 
 >[!CONTEXTUALHELP]

@@ -23,11 +23,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 585
+source-wordcount: '580'
 ht-degree: 36%
-
 ---
-
 # Agregar métricas y dimensiones
 
 {{legacy-arb}}
@@ -64,11 +62,11 @@ No se borra el término de búsqueda:
 * Al hacer clic en la pestaña Dimension, vuelva a la pestaña Métrica.
 * Cuando invoca otros subformularios (modales o sin modo) que al salir, vuelven al Paso 2 del Asistente para solicitudes. Varios ejemplos de estos formularios son
 
-   * Formularios de filtro de dimensión
-   * Formularios de formato de rango de fecha
-   * Formularios de opciones de formato
-   * Formularios de anteponer/posponer texto
-   * Formularios de ubicación del rango de salida
+  * Formularios de filtro de dimensión
+  * Formularios de formato de rango de fecha
+  * Formularios de opciones de formato
+  * Formularios de anteponer/posponer texto
+  * Formularios de ubicación del rango de salida
 
 ## Ordenar una solicitud por métrica
 
