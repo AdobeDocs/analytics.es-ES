@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 38%
+source-wordcount: '1387'
+ht-degree: 33%
 ---
 # Operadores de comparación para segmentos
 
@@ -49,6 +49,18 @@ Por ejemplo, tiene un nombre de página denominado *Mi excelente producto*.
 
 * La regla de segmento **[!UICONTROL Nombre de página]** **[!UICONTROL coincide con]** `* product` coincidirá con el nombre de página anterior.
 * Sin embargo, la regla **[!UICONTROL Nombre de página]** **[!UICONTROL coincide]** `My \* product` coincide únicamente con el nombre de página *Mi* Producto*.
+
+## Espacios en valores de segmento {#spaces}
+
+{{release-limited-testing-section}}
+
+Los segmentos tratan los espacios como parte del valor que introduzca. Esto incluye espacios al principio, al medio o al final de un valor.
+
+* **Espacios al principio o al final de un valor**: Un espacio al principio o al final de un valor cambia lo que coincide con el valor. Por ejemplo, supongamos que su dimensión de ID de aplicación incluye los valores `MyApp 1.4.2` y `MyApp 2.21.0`, y que desea excluir todas las versiones de la versión 1:
+  * **[!UICONTROL El id. de aplicación]** **[!UICONTROL no contiene]** ` 1.` (un espacio seguido de `1.`) excluye `MyApp 1.4.2`, pero mantiene `MyApp 2.21.0`.
+  * **[!UICONTROL El id. de aplicación]** **[!UICONTROL no contiene]** `1.` (sin espacio) excluye ambos valores, porque `2.21.0` también contiene `1.`.
+* **Espacios entre palabras**: el operador **[!UICONTROL contains]** evalúa todo el valor, incluidos los espacios entre palabras. Por ejemplo, **[!UICONTROL el nombre de página]** **[!UICONTROL contiene]** `post office` coincide con *las horas de oficina de correos*, pero no con *publicar un comentario* o *las ubicaciones de las oficinas*. Para hacer coincidir elementos que contengan cualquiera de varias palabras, use **[!UICONTROL contiene cualquiera de]**.
+* **Valores que contienen solo espacios**: Un valor compuesto solo por espacios se evalúa como cualquier otro valor. Por ejemplo, **[!UICONTROL Nombre de página]** **[!UICONTROL contiene]** un solo espacio coincide con cualquier nombre de página que contenga un espacio.
 
 ## Operadores estándar
 

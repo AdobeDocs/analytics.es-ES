@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 50ace1195dfca6da1b044f35c9d84c5638039d0e
+source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
 workflow-type: tm+mt
-source-wordcount: '1679'
-ht-degree: 29%
+source-wordcount: '2008'
+ht-degree: 24%
 ---
 # Notas de la versión actuales de Adobe Analytics (de octubre a diciembre de 2026)
 
-**Última actualización**: 29 de octubre de 2026
+**Última actualización**: 11 de diciembre de 2026
 
 Estas notas de la versión abarcan el periodo de lanzamiento de octubre de 2026. Las versiones de Adobe Analytics funcionan con un [modelo de entrega continua](releases.md) que permite un enfoque más escalable y gradual de la implementación de funcionalidades. Por lo tanto, estas notas de la versión se actualizan varias veces al mes. Compruébelas regularmente.
 
@@ -59,6 +59,7 @@ Estas notas de la versión abarcan el periodo de lanzamiento de octubre de 2026.
 | **Etiquetas de leyenda concisas en las visualizaciones**<br/> Ahora puede acortar las etiquetas de leyenda de visualización, lo que le permitirá distinguirlas de un vistazo. La configuración [!UICONTROL Etiquetas concisas] se centra de forma inteligente en la información que diferencia una etiqueta de otra eliminando los nombres de métricas, segmentos, elementos de dimensión o intervalos de fechas que comparte cada etiqueta.<p>Sin etiquetas concisas, cada etiqueta de leyenda repite los nombres compartidos, lo que puede dar como resultado etiquetas largas cuyas diferencias solo son visibles al pasar el ratón por encima.</p><p>Las etiquetas concisas están desactivadas de forma predeterminada y están disponibles para las visualizaciones de áreas, barras, combinaciones, anillos, histogramas, barras horizontales, líneas y Venn, incluidas las versiones apiladas.</p><p>Para obtener más información, vea [Etiquetas concisas](/help/analyze/analysis-workspace/visualizations/freeform-analysis-visualizations.md#concise-labels).</p> | | 29 de octubre de 2026 |
 | **Generar automáticamente descripciones para componentes y proyectos** <br/>Ahora puede generar automáticamente descripciones para dimensiones, métricas, métricas calculadas, segmentos e intervalos de fechas. Esto ayuda a los usuarios de Workspace a comprender qué componentes utilizar, especialmente en organizaciones con bibliotecas de componentes grandes. <p>Puede generar una descripción para un solo componente o generar descripciones para muchos componentes al mismo tiempo. Para obtener más información, vea [Generar descripciones automáticamente](/help/analyze/analysis-workspace/components/add-component-descriptions.md#automatically-generate-descriptions).</p><p>También puede generar descripciones para proyectos de Workspace al [guardar un proyecto](/help/analyze/analysis-workspace/build-workspace-project/save-projects.md) o desde [Información y configuración del proyecto](/help/analyze/analysis-workspace/build-workspace-project/create-projects.md#project-info-settings).</p> | 29 de octubre de 2026 | 18 de noviembre de 2026 |
 | **Mejoras en los datos de clasificación en los informes de Data Warehouse**<br/> Los datos de clasificación ahora son más precisos en los informes de Data Warehouse. Con estas mejoras, es posible que observe las siguientes diferencias en los informes de Data Warehouse:<ul><li>**Valores en blanco donde anteriormente veía valores de clasificación**: cuando se elimina un valor de clasificación de un conjunto de clasificaciones, Data Warehouse ahora muestra correctamente un valor en blanco. Anteriormente, un valor de clasificación eliminado podía seguir apareciendo en informes posteriores.</li><li>**Valores de clasificación más completos**: en algunos casos, Data Warehouse anteriormente solo mostraba uno de varios valores de clasificación diferentes. Data Warehouse ahora muestra cada valor.</li><li>**Los valores de clasificación pueden representarse de forma diferente en Analysis Workspace (poco común)**: Data Warehouse puede mostrar todos los valores de clasificación asociados, mientras que Analysis Workspace presenta un solo valor. Como resultado, los valores de clasificación pueden diferir ocasionalmente entre Data Warehouse y Analysis Workspace.</li></ul><p>Para obtener más información, consulte [Dimensiones de clasificación en Data Warehouse](/help/export/data-warehouse/component-support.md#classifications).</p> | 14 de octubre de 2026 | Enero de 2027 |
+| **Se ha mejorado el manejo de espacios en los segmentos de Data Warehouse**<br/> Para alinearse más estrechamente con Analysis Workspace, Data Warehouse ahora conserva espacios en los valores de los segmentos. Esto incluye espacios al principio, al medio o al final de un valor.<p>Anteriormente, Data Warehouse gestionaba los espacios de la siguiente manera:</p><ul><li>Se eliminaron los espacios al principio y al final de un valor de segmento.</li><li>Los espacios entre palabras se trataban como separadores de los operadores &quot;contiene&quot;, por lo que cada palabra se evaluaba como un valor independiente.</li><li>Los valores que solo contenían espacios se ignoraban para los operadores &quot;contiene&quot;.</li></ul><p>Como resultado de este cambio, algunos informes de Data Warehouse que utilizan segmentos pueden arrojar resultados diferentes. Si los segmentos utilizan valores que incluyen espacios, compruebe que esos informes devuelven los resultados esperados.</p><p>Para obtener más información, vea [Espacios en los valores de segmento](/help/components/segmentation/seg-reference/seg-operators.md#spaces).</p> | | 4 de enero de 2027 |
 | **Integración de Adobe Brand Visibility**<br/> Conecte Adobe Brand Visibility con los datos de Adobe Analytics de su organización para que pueda medir cómo la detección impulsada por IA se traduce en participación real en el sitio web y resultados comerciales.<p>(Vínculo a la documentación a continuación).</p> | | POR DETERMINAR <br/> (planeado originalmente para octubre de 2026) |
 | **CX Enterprise Coworker: Analice los datos de Adobe Analytics en el chat de compañeros** <br/>Adobe CX Enterprise Coworker Chat ahora puede realizar análisis de datos avanzados que anteriormente solo eran posibles en Analysis Workspace. El chat de compañeros accede a los datos de sus grupos de informes de Adobe Analytics, lo que le permite explorar esos datos y obtener respuestas a las preguntas que se hacen en lenguaje natural.<p>Para obtener más información, consulte [Analizar datos con el chat de compañeros](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/data-insights/analytics-overview) en la documentación de Adobe CX Enterprise Coworker.</p> | 2 de octubre de 2026 | 29 de octubre de 2026<p>(Originalmente planificado para el 25 de septiembre de 2026)</p> |
 | **CX Enterprise Coworker: análisis de la causa raíz de los datos de Adobe Analytics**<br/> Ahora el chat de compañeros puede investigar por qué ha cambiado una métrica en los grupos de informes de Adobe Analytics, en lugar de informar únicamente de que ha cambiado. Pregunte por un cambio en una métrica conocida durante un periodo conocido, como &quot;¿Por qué aumentaron los ingresos el martes?&quot;, y Coworker Chat mostrará las dimensiones y segmentos que contribuyeron al cambio.<p>Para obtener más información, consulte [Resumen del rendimiento empresarial](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/data-insights/business-performance/business-performance) en la documentación de Adobe CX Enterprise Coworker.</p> | 13 de octubre de 2026 | 29 de octubre de 2026 |
@@ -67,18 +68,20 @@ Estas notas de la versión abarcan el periodo de lanzamiento de octubre de 2026.
 
 ### Correcciones en Adobe Analytics
 
-**Activity Map**: AN-494609, AN-493182
-**Analysis Workspace**: AN-495340, AN-494789, AN-493307, AN-468900
-**Clasificaciones**: AN-498043, AN-496619, AN-496468, AN-496217, AN-496133, AN-495567, AN-494651, AN-494345, AN-494312, AN-494261, AN-493645, AN-493507, AN-493336, AN-492869, AN-492812, AN-492751, AN-492750, AN-492741, AN-491032, AN-490802, AN-490796, AN-467849, AN-, AN-, AN-, AN-, AN-
-**Fuentes de datos y Data Warehouse**: AN-494937, AN-493065, AN-489796, AN-479109
-**Migración**: AN-489850, AN-468014
-**Exportaciones**: AN-494337, AN-486563
-**Report Builder**: AN-496602, AN-494224, AN-493737, AN-493508, AN-493505, AN-492806, AN-468981, AN-454376
-**Informes**: AN-493637, AN-461260
-**Grupos de informes**: AN-496773, AN-495227, AN-494981, AN-494372, AN-494370, AN-493629
-**Informes programados**: AN-491103
-**Segmentación**:
-**Otros**: AN-496398, AN-494453, AN-492494
+<!--This is currently through Dec 11 @3:24pm-->
+
+**Activity Map**: AN-510096, AN-503091, AN-496222, AN-493863, AN-494351
+**Analysis Workspace**: AN-512027, AN-506723, AN-509075, AN-509084, AN-506166, AN-503554, AN-504059, AN-504714, AN-503131, AN-503120, AN-497754, AN-496202, AN-496176, AN-499785, AN-492837, AN-493675, AN-514215, AN-514246, AN-514354, AN-468343, AN-454991, AN-468242, AN-467910, AN-510057, AN-, AN-, AN-, AN-, AN-, AN-, AN-, AN-, AN-, AN--, AN-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-, Y-Y-Y-, Y-, Y-Y-Y-, Y-Y-Y-, Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-, Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-Y-
+**Clasificaciones**: AN-512607, AN-506741, AN-508162, AN-507906, AN-507909, AN-508517, AN-506222, AN-500535, AN-504169, AN-504585, AN-502917, AN-503092, AN-501788, AN-501783, AN-503575, AN, AN-503165, AN-503860, AN-500962, AN-498807, AN-496198, AN-495622, AN-495205, AN-495819, AN-495341, AN-499745, AN-496967, AN-490948, AN-493498, AN-498821, AN-498768, AN-498556, AN-, AN-, AN-, AN-, AN-510527, AN-509709, AN-506799, AN-512661, AN-498926, AN-496836, AN-467069, AN-466014, AN-493538, AN-, AN-, AN-406222, AN-349920, AN-510479, AN-514768, AN-504243, AN-512641 514649 496741 406130
+**Fuentes de datos y Data Warehouse**: AN-518742, AN-512188, AN-509486, AN-506156, AN-507875, AN-508572, AN-503189, AN-504152, AN-504273, AN-494765, AN-511676, AN-514109, AN-510039, AN-517925, AN-514104, AN-514133, AN-435001, AN-438439, AN-441914, AN-512233, AN-504171, AN-502897, AN-503551, AN-, AN-, AN-, AN-, AN-
+**Migración**: AN-504339, AN-505417
+**Exportaciones**: AN-505906, AN-502102, AN-497063
+**Report Builder**: AN-507040, AN-503623, AN-498671, AN-496203, AN-495591, AN-499565, AN-499494, AN-502100, AN-513348, AN-452887, AN-441864, AN-377504
+**Informes**: AN-497784, AN-502251, AN-498998, AN-493268, AN-494748, AN-451383, AN-519210
+**Grupos de informes**: AN-512625, AN-506697, AN-495181, AN-499750, AN-510645, AN-502121, AN-466966
+**Informes programados**: AN-512029, AN-498635, AN-494373, AN-493900
+**Segmentación**: AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078
+**Otros**: AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399, AN-510733
 
 ### Avisos de final de la vida útil {#eol}
 
