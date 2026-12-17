@@ -45,7 +45,7 @@ ht-degree: 70%
 
 ## &#x200B;1. Asegúrese de que la implementación sigue estando totalmente alineada con las necesidades de su empresa
 
-Reúnase con el propietario de la empresa y/o los analistas para revisar los cambios en las necesidades empresariales. Averigüe cómo actualizar los KPI y los planes de medición en caso de que su implementación no satisfaga alguna necesidad u oportunidad de medición. Recuerde registrar los cambios en su [BRD y SDR](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
+Reúnase con el propietario de la empresa y/o los analistas para revisar los cambios en las necesidades empresariales. Averigüe cómo actualizar los KPI y los planes de medición en caso de que su implementación no satisfaga alguna necesidad u oportunidad de medición. Recuerde registrar los cambios en su [BRD y SDR](https://experienceleague.adobe.com/es/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;2. Asegúrese de que sus métricas y variables siguen funcionando correctamente
 
