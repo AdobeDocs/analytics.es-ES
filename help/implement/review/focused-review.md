@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 62%
+source-wordcount: '530'
+ht-degree: 53%
 ---
 # Revisión específica (después de cada lanzamiento de sitio web)
 
@@ -43,16 +43,16 @@ ht-degree: 62%
 
 ## &#x200B;1. Comience con los 5 KPI principales
 
-Conocer los 5 indicadores de rendimiento clave (KPI) más importantes le ayudará a determinar las métricas y dimensiones asociadas que debe examinar. Si no ha actualizado los KPI en los últimos 6 meses o si su empresa aún no ha creado ningún KPI, siga [estas instrucciones](/help/implement/review/define-kpis.md).
+Conocer los 5 indicadores clave de rendimiento (KPI) más importantes le ayuda a determinar las métricas y dimensiones asociadas que debe examinar. Si no ha actualizado los KPI en los últimos 6 meses o si su empresa aún no ha creado ningún KPI, siga [estas instrucciones](/help/implement/review/define-kpis.md).
 
 ## &#x200B;2. Asegúrese de que las métricas y las variables de KPI siguen funcionando correctamente
 
 Recuerde que las actualizaciones de código que se realizan con el tiempo pueden tener ramificaciones no deseadas. Debe asegurarse de que todas las métricas y dimensiones asociadas con los [5 KPI principales](/help/implement/review/define-kpis.md) siguen funcionando correctamente. Lo ideal es hacer esto justo después de la publicación de un sitio web; si no lo has hecho en los últimos meses, hazlo *ahora*. Para ello:
 
 * Cree paneles para ver las vistas de tendencias por hora de estas métricas y variables esenciales (o configure [alertas](/help/components/alerts/alerts-overview.md) para cada métrica). A continuación, monitorícelas durante uno o dos días para asegurarse de que obtiene los datos esperados y de que los datos son correctos. Busque puntos de inflexión. Prepárese para solucionar todos los posibles problemas críticos de inmediato. Si encuentra alguna discrepancia, consulte la capa de datos, las reglas del administrador de etiquetas y las reglas de procesamiento para averiguar el motivo.
-* Vuelva a ejecutar el [panel de control de mantenimiento de Analytics](https://express.adobe.com/page/tnNQGNlfzta3b/) para monitorizar las tendencias generales de las métricas y variables de KPI.
+* Vuelva a ejecutar el [panel de control de mantenimiento de Analytics](https://adobe.ly/aahealth) para monitorizar las tendencias generales de las métricas y variables de KPI.
 
-*Para obtener más información sobre cómo asegurarse de que las métricas y variables funcionan correctamente, [lea estas sugerencias](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-discussions/my-five-best-tips-for-keeping-adobe-analytics-humming/td-p/388608?profile.language=es) de la campeona de Adobe Analytics, Sarah Owen.*
+*Para obtener más información sobre cómo asegurarse de que las métricas y variables funcionan correctamente, [lea estas sugerencias](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134?lang=es) de la campeona de Adobe Analytics, Sarah Owen.*
 
 ## &#x200B;3. Examine a fondo los datos de la sección actualizada del sitio
 
@@ -62,7 +62,7 @@ Asegúrese de que la versión más reciente del sitio no haya repercutido en la 
 
 Si ha añadido o cambiado recientemente métricas o variables, deberá actualizar el Documento de requisitos de empresa (BRD) y la Referencia de diseño de soluciones (SDR).
 
-Si no tiene documentación sobre la implementación, exporte una lista de variables y cree su BRD o SDR con [esta plantilla](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=es#implementation).
+Si no tiene documentación sobre la implementación, exporte una lista de variables y cree su BRD o SDR con [esta plantilla](https://experienceleague.adobe.com/es/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;5. Aborde inmediatamente cualquier brecha que encuentre en la calidad de los datos
 
