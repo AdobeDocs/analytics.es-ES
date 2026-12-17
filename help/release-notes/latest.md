@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
+source-git-commit: 63fd2c99dcb3dd4abc07c1a49ce7cae813c5d929
 workflow-type: tm+mt
-source-wordcount: '2008'
-ht-degree: 24%
+source-wordcount: '2173'
+ht-degree: 23%
 ---
 # Notas de la versión actuales de Adobe Analytics (de octubre a diciembre de 2026)
 
-**Última actualización**: 11 de diciembre de 2026
+**Última actualización**: 16 de diciembre de 2026
 
 Estas notas de la versión abarcan el periodo de lanzamiento de octubre de 2026. Las versiones de Adobe Analytics funcionan con un [modelo de entrega continua](releases.md) que permite un enfoque más escalable y gradual de la implementación de funcionalidades. Por lo tanto, estas notas de la versión se actualizan varias veces al mes. Compruébelas regularmente.
 
@@ -82,6 +82,12 @@ Estas notas de la versión abarcan el periodo de lanzamiento de octubre de 2026.
 **Informes programados**: AN-512029, AN-498635, AN-494373, AN-493900
 **Segmentación**: AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078
 **Otros**: AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399, AN-510733
+
+### Avisos importantes para los administradores de Adobe Analytics {#admin}
+
+| Aviso | Fecha de incorporación o actualización | Descripción |
+| --- | --- | --- |
+| **Próximo cambio en los datos DMA en las fuentes de datos** | 15 de diciembre de 2026 | Nielsen ha actualizado los términos de licencia de sus datos de área de mercado designada (DMA) en relación con las fuentes de datos. A partir del **31 de marzo de 2027**, las columnas `geo_dma` y `m_geo_dma` de las fuentes de datos se rellenan únicamente para las organizaciones que tienen un acuerdo de licencia directamente con Nielsen. Para todas las demás organizaciones, estas columnas permanecen en las fuentes de datos para que las configuraciones de fuentes existentes sigan funcionando, pero contienen una cadena vacía (`""`) en los archivos recién enviados.<p>Este cambio no afecta a los datos DMA en Analysis Workspace, Data Warehouse ni en informes programados. Los archivos de fuentes de datos entregados antes del 31 de marzo de 2027 no cambian.</p><p>Si su organización depende de los datos DMA en las fuentes de datos, inicie el proceso de licencias de Nielsen mucho antes del 31 de marzo de 2027 para evitar interrupciones.</p><p>Para obtener más información, incluido cómo habilitar los datos DMA para su organización después de obtener una licencia de Nielsen, consulte [Datos DMA en fuentes de datos](/help/export/analytics-data-feed/c-df-contents/dma-data.md).</p> |
 
 ### Avisos de final de la vida útil {#eol}
 
