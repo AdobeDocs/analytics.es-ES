@@ -23,9 +23,9 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: adb1abb0c0eab08dff8debe57bb52ec098df2a56
+source-git-commit: 5ca8959b37d41b78a6c70fa248cab94cd9866def
 workflow-type: tm+mt
-source-wordcount: '1694'
+source-wordcount: '1757'
 ht-degree: 13%
 ---
 # La clasificación establece reglas
@@ -44,7 +44,7 @@ Usted define las reglas en el contexto de un conjunto de clasificación. Este co
 
 Para definir un conjunto de reglas para un conjunto de clasificaciones:
 
-1. Seleccione **[!UICONTROL Componentes]** en la barra de menús superior de Adobe Analytics y, a continuación, seleccione **[!UICONTROL Conjuntos de clasificaciones]**.
+1. **[!UICONTROL Componentes]** de Select en la barra de menús superior de Adobe Analytics y, a continuación, seleccione **[!UICONTROL Conjuntos de clasificaciones]**.
 1. En **[!UICONTROL Conjuntos de clasificaciones]**, seleccione la pestaña **[!UICONTROL Conjuntos de clasificaciones]**.
 1. En el administrador **[!UICONTROL Conjuntos de clasificaciones]**, seleccione el conjunto de clasificaciones para el que desea definir las reglas.
 1. En el cuadro de diálogo **[!UICONTROL Conjunto de clasificaciones: _nombre del conjunto de clasificaciones_]**, seleccione la pestaña **[!UICONTROL Reglas]**.
@@ -52,20 +52,20 @@ Para definir un conjunto de reglas para un conjunto de clasificaciones:
    * Si accede a la interfaz **[!UICONTROL Rules]** por primera vez, o si utiliza el generador heredado, aparecerá un cuadro de diálogo para ayudarle a empezar. Las opciones son:
 
      * **Migrar reglas existentes**. Importe las reglas de clasificación actuales y continúe trabajando con ellas en la nueva interfaz. Las reglas existentes se conservan y se convierten al nuevo formato.
-       * Seleccione **[!UICONTROL Migrar reglas]** para continuar.
+       * Select **[!UICONTROL Migrar reglas]** para continuar.
        * En el diálogo **[!UICONTROL Confirmar migración]**, lea las implicaciones de la migración.
-         * Seleccione **[!UICONTROL Migrar reglas]** para confirmar la migración. Una vez completada la migración, use la [interfaz del conjunto de reglas](#rule-set-interface) para crear nuevas reglas y editar las reglas migradas existentes.
-         * Seleccione **[!UICONTROL Cancelar]** para cancelar la migración
+         * Select **[!UICONTROL Migrar reglas]** para confirmar la migración. Una vez completada la migración, use la [interfaz del conjunto de reglas](#rule-set-interface) para crear nuevas reglas y editar las reglas migradas existentes.
+         * Select **[!UICONTROL Cancelar]** para cancelar la migración
 
-     * **Empiece de nuevo**. Cree nuevas reglas de clasificación desde cero con el nuevo generador de reglas. Seleccione esta opción si desea volver a diseñar la lógica de clasificación o empezar de nuevo con nuevas reglas de clasificación.
-       * Seleccione **[!UICONTROL Crear nuevas reglas]** para continuar.
+     * **Empiece de nuevo**. Cree nuevas reglas de clasificación desde cero con el nuevo generador de reglas. Select utiliza esta opción si desea rediseñar la lógica de clasificación o empezar a usar nuevas reglas de clasificación.
+       * Select **[!UICONTROL Crear nuevas reglas]** para continuar.
        * En el cuadro de diálogo **[!UICONTROL Confirmar inicio reciente]**, lea las implicaciones de un nuevo inicio.
-         * Seleccione **[!UICONTROL Comenzar de nuevo]** para confirmar un nuevo inicio y descartar las reglas existentes. Use la [interfaz del conjunto de reglas](#rule-set-interface) para crear nuevas reglas.
+         * Select **[!UICONTROL Empiece de nuevo]** para confirmar un nuevo inicio y descartar las reglas existentes. Use la [interfaz del conjunto de reglas](#rule-set-interface) para crear nuevas reglas.
          * Seleccione **[!UICONTROL Cancelar]** para cancelar.
 
 
      * **Usar interfaz heredada**. Continúe utilizando la interfaz anterior del generador de reglas. Puede migrar a la nueva experiencia en cualquier momento cuando esté listo.
-       * Seleccione **[!UICONTROL Ir a la interfaz heredada]** para continuar. Se le dirigirá a la interfaz heredada de **[!UICONTROL Generador de reglas de clasificación]**.
+       * Select **[!UICONTROL Vaya a la interfaz heredada]** para continuar. Se le dirigirá a la interfaz heredada de **[!UICONTROL Generador de reglas de clasificación]**.
 
    * Si ya ha migrado reglas o ha creado nuevas reglas para un conjunto de clasificaciones, acaba directamente en la interfaz del conjunto de reglas.
 
@@ -87,9 +87,10 @@ Para crear o editar reglas, utilice la interfaz Conjunto de reglas.
 |---|---|---|
 | 1 | **[!UICONTROL Funciones]** | Utiliza el área **[!UICONTROL Funciones]** para seleccionar y arrastrar y soltar las funciones en el generador de conjuntos de reglas. |
 | 2 | **Generador de conjuntos de reglas** | El conjunto de reglas se crea mediante una o varias reglas. Una regla es la implementación de una función y siempre está asociada a una sola función. Una función puede tener varios operadores. Para crear una regla, arrastre y suelte una función en el generador de conjuntos de reglas. El tipo de función define la interfaz de la regla. <br/>Consulte la [Interfaz de regla](#rule-interface) para obtener más información.<br/>Puede insertar funciones en cualquier lugar, y las funciones se ejecutan en secuencia para determinar los valores finales de las clasificaciones.<br/>Use **[!UICONTROL Contraer todo]** para contraer todas las reglas y use **[!UICONTROL Expandir todo]** para expandir todas las reglas. |
-| 3 | **[!UICONTROL Estado]** | Mostrar el estado y la última fecha de modificación del conjunto de reglas. <br/>Seleccione **[!UICONTROL Activar]** para activar el conjunto de reglas. <br/>Seleccione **[!UICONTROL Desactivar]** para desactivar el conjunto de reglas. |
-| 4 | **[!UICONTROL Retrospectiva]** | Especifique la ventana retrospectiva para el conjunto de reglas.<br/>Seleccione una opción (de 1 mes a 6 meses) en el menú desplegable.<br/>Seleccione **[!UICONTROL Realizar retrospectiva]** para realizar una retrospectiva utilizando el período retrospectivo seleccionado. |
-| 5 | **[!UICONTROL Opciones de prueba]** | Utilice valores de dimensión clave de muestra para probar las clasificaciones: <ul><li>Agregue o pegue valores en el área de texto **[!UICONTROL Claves de muestra]**.<br/>Compruebe **[!UICONTROL Recordar claves de ejemplo]** para asegurarse de que las claves de ejemplo persisten en un uso diferente de la interfaz del conjunto de reglas.</li><li>Seleccione **[!UICONTROL Probar conjunto de reglas]** para probar el conjunto de reglas.</li></ul> |
+| 3 | **[!UICONTROL Estado]** | Mostrar el estado y la última fecha de modificación del conjunto de reglas. <br/>Select **[!UICONTROL Activar]** para activar el conjunto de reglas. <br/>Select **[!UICONTROL Desactive]** para desactivar el conjunto de reglas. |
+| 4 | **[!UICONTROL Sobrescribir valores]** | Select muestra cómo sobrescribir valores. <ul><li>**[!UICONTROL Sobrescribir cualquier valor existente]**. Sobrescribe un valor que ya existe en los datos de clasificación.</li><li>**[!UICONTROL Sobrescribir solo los valores sin establecer]**. Sobrescribe solo los valores que no estén configurados (no configurados).</li></ul>Ejemplo:<table><thead><tr><th scope="col">Configuración</th><th scope="col">Datos existentes</th><th scope="col">Resultado de regla</th><th scope="col">Resultado</th></tr></thead><tbody><tr><td>Sobrescribir cualquier valor existente</td><td>Socio</td><td>Correo electrónico</td><td>**Correo electrónico**</td></tr><tr><td>Sobrescribir solo los valores no establecidos</td><td>Socio</td><td>Correo electrónico</td><td>**Socio**</td></tr><tr><td>Sobrescribir solo los valores no establecidos</td><td>*Anular*</td><td>Correo electrónico</td><td>**Correo electrónico**</td></tr></tbody></table> |
+| 5 | **[!UICONTROL Retrospectiva]** | Especifique la ventana retrospectiva para el conjunto de reglas.<br/>Select tiene una opción (de 1 mes a 6 meses) en el menú desplegable.<br/>Select **[!UICONTROL Realice una retrospectiva]** para realizar una retrospectiva utilizando el período retrospectivo seleccionado. |
+| 6 | **[!UICONTROL Opciones de prueba]** | Utilice valores de dimensión clave de muestra para probar las clasificaciones: <ul><li>Agregue o pegue valores en el área de texto **[!UICONTROL Claves de muestra]**.<br/>Compruebe **[!UICONTROL Recordar claves de ejemplo]** para asegurarse de que las claves de ejemplo persisten en un uso diferente de la interfaz del conjunto de reglas.</li><li>Select **[!UICONTROL Prueba el conjunto de reglas]** para probar tu conjunto de reglas.</li></ul> |
 
 
 ## Interfaz de regla
@@ -102,9 +103,9 @@ Puede definir cada regla individual dentro del conjunto de reglas en la interfaz
 |---|---|
 | 1 | Nombre de la función seleccionada y entrada introducida para la función. |
 | 2 | Entrada de la función seleccionada. La entrada depende de la función seleccionada. Por ejemplo, para la función **[!UICONTROL Expresión regular]**, la entrada es una expresión regular. Y para la función **[!UICONTROL Split]**, la entrada es un token. Introduzca la entrada adecuada para la función específica. Por ejemplo, `^(.+)\:(.+)\:(.+)$` para una expresión regular que identifica tres clasificaciones en un código de campaña interno. |
-| 3 | Cada operación establece una clasificación específica en un valor. <br/>Seleccione una clasificación del menú desplegable **[!UICONTROL Establecer clasificación]** e introduzca un valor para **[!UICONTROL to]**. <br/>Use ![CrossSize400](/help/assets/icons/CrossSize400.svg) para eliminar una operación de la lista. |
-| 4 | Seleccione ![Agregar](/help/assets/icons/Add.svg) **[!UICONTROL Agregar operación]** para agregar una operación adicional a la función. |
-| 5 | Seleccione ![ChevronDown](/help/assets/icons2/ChevronDown.svg) para contraer la regla. Seleccione ![ChevronLeft](/help/assets/icons/ChevronLeft.svg) para expandir la regla.<br/>Seleccione ![CrossSize400](/help/assets/icons/CrossSize400.svg) para eliminar la regla. |
+| 3 | Cada operación establece una clasificación específica en un valor. <br/>Select ha agregado una clasificación al menú desplegable **[!UICONTROL Establecer clasificación]** y ha introducido un valor para **[!UICONTROL to]**. <br/>Use ![CrossSize400](/help/assets/icons/CrossSize400.svg) para eliminar una operación de la lista. |
+| 4 | Select ![Agregar](/help/assets/icons/Add.svg) **[!UICONTROL Agregar operación]** para agregar una operación adicional a la función. |
+| 5 | Select ![ChevronDown](/help/assets/icons2/ChevronDown.svg) para contraer la regla. Select ![ChevronLeft](/help/assets/icons/ChevronLeft.svg) para expandir la regla.<br/>Select ![CrossSize400](/help/assets/icons/CrossSize400.svg) para eliminar la regla. |
 
 ## Referencia de función
 
